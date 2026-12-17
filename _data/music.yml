@@ -3,6 +3,22 @@
 # Top artists of each year ordered from most recent to oldest, descending
 # Each artist is ordered from most to least listened
 
+- year: "2026"
+  artists:
+    "DeathbyRomy":
+      is_new: true
+    "Poppy":
+      is_new: true
+    "Three Days Grace":
+      is_returning: true
+    "Ella Boh": {}
+    "Ari Abdul":
+      is_returning: true
+    "FKA Rayne": {}
+    "Reol":
+      is_returning: true
+    "MOTHICA": {}
+
 - year: "2025"
   artists:
     "MOTHICA":
